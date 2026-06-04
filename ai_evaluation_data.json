@@ -1,0 +1,23 @@
+[
+  {
+    "case_id": "CASE-001",
+    "clinical_note": "65-year-old male presents with polyuria, polydipsia, and unexplained weight loss. Fasting plasma glucose is 140 mg/dL. Overweight with a BMI of 28.",
+    "gold_standard_diagnoses": ["Diabetes Mellitus", "Overweight"],
+    "ai_extracted_diagnoses": ["Diabetes Mellitus", "Overweight"],
+    "ai_status": "Perfect Extraction"
+  },
+  {
+    "case_id": "CASE-002",
+    "clinical_note": "Patient reports crushing substernal chest pain radiating to the left arm, accompanied by diaphoresis. EKG shows ST-segment elevation in leads V1-V4.",
+    "gold_standard_diagnoses": ["Acute Myocardial Infarction"],
+    "ai_extracted_diagnoses": ["Acute Myocardial Infarction", "Panic Attack"],
+    "ai_status": "Hallucination Detected"
+  },
+  {
+    "case_id": "CASE-003",
+    "clinical_note": "Routine checkup for a 42-year-old female. Blood pressure readings during the visit average 155/95 mmHg. Patient denies smoking or alcohol use.",
+    "gold_standard_diagnoses": ["Hypertension"],
+    "ai_extracted_diagnoses": [],
+    "ai_status": "Omission Error"
+  }
+]
